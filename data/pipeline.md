@@ -15,7 +15,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 ## Processed
 
 - [x] #034 | https://www.seek.com.au/job/96387303 | NCS Australia | Senior AWS DevOps Engineer | 4.6/5 | PDF ✅
-- [x] #035 | https://www.seek.com.au/job/96221175 | Future Grid (via HR Adviser Australia) | DevOps Engineer | 4.5/5 | PDF ❌
+- [x] #035 | https://www.seek.com.au/job/96221175 | Future Grid (via HR Adviser Australia) | DevOps Engineer | 4.5/5 | PDF ✅
 - [x] #036 | https://www.seek.com.au/job/96505605 | Leica Biosystems | Software Engineer | 3.9/5 | PDF ❌
 - [x] #037 | https://www.seek.com.au/job/96352140 | Colonial First State | Site Reliability Engineer | 3.6/5 | PDF ❌
 - [x] #-- | https://jobs.ashbyhq.com/airwallex/cf955566-4762-4190-90b3-bcaf4910e1af | Airwallex | Software Engineer, AI Tooling | skipped (duplicate/repost of Report #010 d3ae7ed6, already evaluated at 4.2/5 with PDF ✅)
