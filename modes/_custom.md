@@ -35,6 +35,7 @@
 - Default to plain-text cover letters ready to paste when portals provide a text box (generate a cover PDF only when requested); use a formal-practical tone, curiosity-style closing, clear acronyms, zero em dashes, and avoid repeating filler words across CV and cover letter.
 - Never include raw EC2 dollar amounts (`~70%` reduction only) or unverified/excluded tools (`MySQL max_connections`, `rclone`, `Apache Solr`, `RS485`, `VFIO`, `asyncio`, `Jinja`/`Jinja2`), private project/client/colleague names, or internal hostnames in any CV, cover letter, report, or public profile.
 - Avoid submitting two simultaneous applications to the same employer (keep `#021` Maurice Blackburn Connect on hold while `#020` Personal Law is active; `#001` and `#006` Amazon roles also currently on hold).
+- Commit and push `/home/homebot/jobs/career-ops-data` after every tracker, scan, pipeline, report, or CV update.
 
 ## Custom Workflows
 

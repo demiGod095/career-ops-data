@@ -5,50 +5,51 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 ## Pending
 
 
-- [ ] https://careers-australia-atlassian.icims.com/jobs/27078/senior-software-engineer--data-platform/job | Atlassian | Senior Software Engineer- Data Platform | Sydney - Australia - Sydney, 2000 Australia; Remote - Remote; Melbourne - Australia - Melbourne, 3000 Australia; Brisbane - Australia - Brisbane, Australia | yrs: unread
-- [ ] https://careers-australia-atlassian.icims.com/jobs/27344/senior-software-engineer/job | Atlassian | Senior Software Engineer | Sydney - Australia - Sydney, 2000 Australia; Remote - Remote; Melbourne - Australia - Melbourne, 3000 Australia; Brisbane - Australia - Brisbane, Australia | yrs: unread
+- [ ] https://careers-australia-atlassian.icims.com/jobs/27078/senior-software-engineer--data-platform/job | Atlassian | Senior Software Engineer- Data Platform | Sydney - Australia - Sydney, 2000 Australia; Remote - Remote; Melbourne - Australia - Melbourne, 3000 Australia; Brisbane - Australia - Brisbane, Australia | yrs: unread | unreadable: dns_error
+- [ ] https://careers-australia-atlassian.icims.com/jobs/27344/senior-software-engineer/job | Atlassian | Senior Software Engineer | Sydney - Australia - Sydney, 2000 Australia; Remote - Remote; Melbourne - Australia - Melbourne, 3000 Australia; Brisbane - Australia - Brisbane, Australia | yrs: unread | unreadable: dns_error
 
-- [ ] https://www.seek.com.au/job/96495973 | Profusion PAC Pty Ltd | Senior AWS DevOps Engineer - Financial Services | Melbourne VIC, Australia
-- [ ] https://www.seek.com.au/job/96368062 | FinXL IT Professional Services | DevOps Engineer | Melbourne VIC, Australia
-- [ ] https://www.seek.com.au/job/96043384 | Launch Recruitment Pty Ltd | DevOps Engineer | Melbourne VIC, Australia
-- [ ] https://www.seek.com.au/job/96221175 | HR Adviser Australia | DevOps Engineer | Melbourne VIC, Australia
-- [ ] https://www.seek.com.au/job/96368483 | iterate | 2 x Senior DevSecOps Engineer | Melbourne VIC, Australia
-- [ ] https://www.seek.com.au/job/95981768 | Talent | EL1 DevOps Engineer | Richmond, Melbourne VIC, Australia
-- [ ] https://www.seek.com.au/job/96344272 | Kinexus | DevSecOps Engineer | Melbourne VIC, Australia
-- [ ] https://www.seek.com.au/job/96297690 | Downer EDI Limited | IAM Engineer - DevOps and Automation | Melbourne VIC, Australia
-- [ ] https://www.seek.com.au/job/96357251 | Clicks IT Recruitment (ACT) | Solution Architect (DevSecOps, Cloud & AI) | Melbourne VIC, Australia
-- [ ] https://www.seek.com.au/job/96390721 | Talent | Principle Platform Engineer | Melbourne VIC, Australia
-- [ ] https://www.seek.com.au/job/96485302 | Findex | Lead Platform Engineer | Melbourne VIC, Australia
-- [ ] https://www.seek.com.au/job/96224597 | RONIN Dynamics Pty Ltd | Senior Cyber Security Engineer (Azure, AWS, DevSecOps) | Melbourne VIC, Australia
-- [ ] https://www.seek.com.au/job/96111446 | Leidos Australia Pty Ltd | Senior Platform Engineer, Operating System SME | Melbourne VIC, Australia
-- [ ] https://www.seek.com.au/job/95980690 | UniSuper Management Pty Ltd | Senior Site Reliability Engineer | Melbourne VIC, Australia
-- [ ] https://www.seek.com.au/job/96013927 | Talenza | Senior Software Engineer | Melbourne VIC, Australia
-- [ ] https://www.seek.com.au/job/96505605 | Leica Biosystems | Software Engineer | Mount Waverley, Melbourne VIC, Australia
-- [ ] https://www.seek.com.au/job/96352140 | Colonial First State Investments Limited | Site Reliability Engineer | Hawthorn, Melbourne VIC, Australia
-- [ ] https://www.seek.com.au/job/96012140 | Talent | Senior Site Reliability Engineer | Richmond, Melbourne VIC, Australia
-- [ ] https://www.seek.com.au/job/96501292 | Aged Care Quality and Safety Commission | ICT System Administrator (Infrastructure) | Melbourne VIC, Australia
-
-- [ ] https://jobs.ashbyhq.com/airwallex/63aeda84-dcf8-4ad0-be04-2771c269ca35 | Airwallex | Senior Software Engineer, AI Tooling | AU - Melbourne · Melbourne · Australia · AU - Sydney · Sydney | 180000-220000 AUD | posted: 2026-12-24 | yrs: 8/10+
-- [ ] https://jobs.ashbyhq.com/airwallex/1e6358fd-ea77-4bce-a02c-a6f62b5ec1b6 | Airwallex | Staff Software Engineer, AI Tooling | AU - Melbourne · Melbourne · Australia · AU - Sydney · Sydney | posted: 2026-12-24 | yrs: 8/10+
-- [ ] https://jobs.ashbyhq.com/airwallex/cf955566-4762-4190-90b3-bcaf4910e1af | Airwallex | Software Engineer, AI Tooling | AU - Sydney · Sydney · Australia · AU - Melbourne · Melbourne | 150000-170000 USD | posted: 2026-12-24 | yrs: 3/10+
-
-- [ ] https://www.seek.com.au/job/96387303 | NCS | Senior AWS DevOps Engineer | Melbourne VIC, Australia
-- [ ] https://www.seek.com.au/job/96622061 | DBG Health | Cloud Engineer - D365 | Richmond, Melbourne VIC, Australia
-- [ ] https://www.seek.com.au/job/96127865 | Iress Limited | DevOps Engineer | Melbourne VIC, Australia
-- [ ] https://www.seek.com.au/job/96210309 | Face2Face Recruitment | Senior DevSecOps Security Engineer | Melbourne VIC, Australia
-- [ ] https://www.seek.com.au/job/96332167 | GRANITE GROUP | Senior Azure System Engineer | Melbourne VIC, Australia
-- [ ] https://www.seek.com.au/job/96609704 | Aurecon | Systems Engineer - Cyber Security | Melbourne VIC, Australia
-- [ ] https://www.seek.com.au/job/96458223 | Emmbr | System Engineer | Melbourne VIC, Australia
-- [ ] https://www.seek.com.au/job/96334687 | Robert Half | Fullstack Software Engineer | Melbourne VIC, Australia
-- [ ] https://www.seek.com.au/job/96390807 | Private Advertiser | Senior Full Stack Software Engineer | South Melbourne, Melbourne VIC, Australia
-- [ ] https://www.seek.com.au/job/96300078 | Talenza | Senior Software Engineer (NV2 Required) | Melbourne VIC, Australia
-- [ ] https://www.seek.com.au/job/96139975 | FDM Group Limited (ANZ) | Project Grace: Software Engineering Graduate Program | Melbourne VIC, Australia
-- [ ] https://www.seek.com.au/job/96606648 | BAE Systems | Senior Systems Administrator - Cyber Security | Richmond, Melbourne VIC, Australia
-- [ ] https://www.seek.com.au/job/96412987 | ISS Facility Services | Food & Beverage System Administrator | Melbourne VIC, Australia
-- [ ] https://www.seek.com.au/job/96605511 | Halcyon Knights Pty Ltd | Senior Systems Engineer | Melbourne VIC, Australia
-- [ ] https://www.seek.com.au/job/96137227 | Peoplebank Australia VIC | Senior Infrastructure Engineer | Melbourne VIC, Australia
+- [ ] https://www.seek.com.au/job/96485302 | Findex | Lead Platform Engineer | Melbourne VIC, Australia | note: marginal 3.3/5
+- [ ] https://jobs.ashbyhq.com/airwallex/63aeda84-dcf8-4ad0-be04-2771c269ca35 | Airwallex | Senior Software Engineer, AI Tooling | AU - Melbourne · Melbourne · Australia · AU - Sydney · Sydney | 180000-220000 AUD | posted: 2026-12-24 | yrs: 8/10+ | note: marginal 3.2/5
+- [ ] https://www.seek.com.au/job/96390807 | Private Advertiser | Senior Full Stack Software Engineer | South Melbourne, Melbourne VIC, Australia | note: marginal 3.2/5 (undisclosed employer)
 
 ## Processed
+
+- [x] #034 | https://www.seek.com.au/job/96387303 | NCS Australia | Senior AWS DevOps Engineer | 4.6/5 | PDF ✅
+- [x] #035 | https://www.seek.com.au/job/96221175 | Future Grid (via HR Adviser Australia) | DevOps Engineer | 4.5/5 | PDF ❌
+- [x] #036 | https://www.seek.com.au/job/96505605 | Leica Biosystems | Software Engineer | 3.9/5 | PDF ❌
+- [x] #037 | https://www.seek.com.au/job/96352140 | Colonial First State | Site Reliability Engineer | 3.6/5 | PDF ❌
+- [x] #-- | https://jobs.ashbyhq.com/airwallex/cf955566-4762-4190-90b3-bcaf4910e1af | Airwallex | Software Engineer, AI Tooling | skipped (duplicate/repost of Report #010 d3ae7ed6, already evaluated at 4.2/5 with PDF ✅)
+
+- [x] #-- | https://www.seek.com.au/job/96495973 | Profusion PAC Pty Ltd | Senior AWS DevOps Engineer - Financial Services | skipped (triage 1.5/5: Hard DQ 6-month contract ($1k/day), undisclosed agency client)
+- [x] #-- | https://www.seek.com.au/job/96368062 | FinXL IT Professional Services | DevOps Engineer | skipped (triage 2.0/5: Hard DQ contract/temp role, undisclosed agency client)
+- [x] #-- | https://www.seek.com.au/job/96368483 | iterate | 2 x Senior DevSecOps Engineer | skipped (triage 2.0/5: Hard DQ contractor role, undisclosed agency client)
+- [x] #-- | https://www.seek.com.au/job/96344272 | Kinexus | DevSecOps Engineer | skipped (triage 1.0/5: Hard DQ 12-month contract + requires active NV1 clearance)
+- [x] #-- | https://www.seek.com.au/job/96297690 | Downer EDI Limited | IAM Engineer - DevOps and Automation | skipped (triage 2.5/5: pure Active Directory/Entra ID/PowerShell/MS Graph/IGA stack mismatch)
+- [x] #-- | https://www.seek.com.au/job/96357251 | Clicks IT Recruitment (ACT) | Solution Architect (DevSecOps, Cloud & AI) | skipped (triage 1.0/5: Hard DQ 12-month contract + requires active AGSVA Baseline clearance)
+- [x] #-- | https://www.seek.com.au/job/96390721 | Talent | Principle Platform Engineer | skipped (triage 2.0/5: Hard DQ 3-6 month contract with extensions, undisclosed agency client)
+- [x] #-- | https://www.seek.com.au/job/96224597 | RONIN Dynamics Pty Ltd | Senior Cyber Security Engineer (Azure, AWS, DevSecOps) | skipped (triage 2.0/5: Hard DQ 12-month fixed-term contract, undisclosed agency client)
+- [x] #-- | https://www.seek.com.au/job/96111446 | Leidos Australia Pty Ltd | Senior Platform Engineer, Operating System SME | skipped (triage 2.0/5: Hard DQ requires active NV1 clearance + heavy Windows SOE)
+- [x] #-- | https://www.seek.com.au/job/96501292 | Aged Care Quality and Safety Commission | ICT System Administrator (Infrastructure) | skipped (triage 2.0/5: Hard DQ non-ongoing intermittent contract up to 12m + Windows/Intune/SCCM)
+- [x] #-- | https://jobs.ashbyhq.com/airwallex/1e6358fd-ea77-4bce-a02c-a6f62b5ec1b6 | Airwallex | Staff Software Engineer, AI Tooling | skipped (triage 2.8/5: Staff SWE (8+ yrs SWE) exceeds 5-6 yrs infra-heavy profile)
+- [x] #-- | https://www.seek.com.au/job/96622061 | DBG Health | Cloud Engineer - D365 | skipped (triage 1.8/5: pure Dynamics 365 F&O, Power Platform, Azure, Entra ID stack mismatch)
+- [x] #-- | https://www.seek.com.au/job/96127865 | Iress Limited | DevOps Engineer | skipped (triage 1.5/5: Hard DQ stated salary $78k-$88k + super below $100k AUD floor)
+- [x] #-- | https://www.seek.com.au/job/96210309 | Face2Face Recruitment | Senior DevSecOps Security Engineer | skipped (triage 1.0/5: Hard DQ contract role + requires active NV1 clearance)
+- [x] #-- | https://www.seek.com.au/job/96332167 | GRANITE GROUP | Senior Azure System Engineer | skipped (triage 2.0/5: pure Microsoft/Azure/M365/Intune/Windows Server/VMware stack mismatch)
+- [x] #-- | https://www.seek.com.au/job/96609704 | Aurecon | Systems Engineer - Cyber Security | skipped (triage 2.2/5: pure Azure/Entra ID/PowerShell/Sentinel/Cisco/Zscaler stack mismatch)
+- [x] #-- | https://www.seek.com.au/job/96458223 | Emmbr | System Engineer | skipped (triage 1.5/5: Hard DQ 12-month fixed-term contract + Wintel/VMware/SQL Server/AD stack)
+- [x] #-- | https://www.seek.com.au/job/96334687 | Robert Half | Fullstack Software Engineer | skipped (triage 2.5/5: Azure/.NET/React fullstack mismatch, undisclosed agency client)
+- [x] #-- | https://www.seek.com.au/job/96300078 | Talenza | Senior Software Engineer (NV2 Required) | skipped (triage 1.0/5: Hard DQ requires active NV2 clearance, undisclosed agency client)
+- [x] #-- | https://www.seek.com.au/job/96139975 | FDM Group Limited (ANZ) | Project Grace: Software Engineering Graduate Program | skipped (triage 1.5/5: graduate-only 2.5-yr training program mismatch for 5+ yr engineer)
+- [x] #-- | https://www.seek.com.au/job/96606648 | BAE Systems | Senior Systems Administrator - Cyber Security | skipped (triage 1.0/5: Hard DQ requires active NV2 clearance + Windows Server/vSphere/Horizon)
+- [x] #-- | https://www.seek.com.au/job/96412987 | ISS Facility Services | Food & Beverage System Administrator | skipped (triage 1.0/5: non-IT catering/food ingredient data-entry admin role)
+- [x] #-- | https://www.seek.com.au/job/96605511 | Halcyon Knights Pty Ltd | Senior Systems Engineer | skipped (triage 1.8/5: pre-sales physical structured cabling/copper-fibre DC design (BICSI/CAD))
+- [x] #-- | https://www.seek.com.au/job/96137227 | Peoplebank Australia VIC | Senior Infrastructure Engineer | skipped (triage 1.0/5: Hard DQ 12-month contract + requires active NV1+ clearance)
+
+- [x] ~~https://www.seek.com.au/job/96043384 | Launch Recruitment Pty Ltd | DevOps Engineer~~ — posting expired (liveness sweep)
+- [x] ~~https://www.seek.com.au/job/95981768 | Talent | EL1 DevOps Engineer~~ — posting expired (liveness sweep)
+- [x] ~~https://www.seek.com.au/job/95980690 | UniSuper Management Pty Ltd | Senior Site Reliability Engineer~~ — posting expired (liveness sweep)
+- [x] ~~https://www.seek.com.au/job/96013927 | Talenza | Senior Software Engineer~~ — posting expired (liveness sweep)
+- [x] ~~https://www.seek.com.au/job/96012140 | Talent | Senior Site Reliability Engineer~~ — posting expired (liveness sweep)
 
 - [x] #028 | https://jobs.smartrecruiters.com/carsales/744000167806019-senior-devops-engineer | Carsales | Senior DevOps Engineer — Report 028 (4.6/5, Apply)
 - [x] #029 | https://www.saab.com/career/job-opportunities/software-engineer---multiple-opportunities3 | Saab Australia Pty Ltd | Software Engineer - Multiple Opportunities (SEEK 96543387) — Report 029 (4.1/5, Apply)
