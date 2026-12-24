@@ -1,0 +1,11 @@
+timestamp	status	companies	boards	found	filtered_title	filtered_tier	filtered_location	filtered_posting_age	filtered_salary	filtered_content	filtered_cooldown	dupes	new_added	errors	filtered_blacklist	filtered_visa	filtered_posted_date	filtered_country_eligibility	boards_failed	boards_recovered
+2026-12-07T08:20:12.909Z	completed	109	1	15871	15057	0	812	0	0	0	0	0	2	5	0	0	0	0	5	0
+2026-12-07T09:11:29.214Z	completed	117	1	16347	15463	0	873	5	0	0	0	2	4	5	0	0	0	0	5	0
+2026-12-17T01:33:01.629Z	completed	120	1	10695	9723	0	942	18	0	0	0	4	8	1	0	0	0	0	1	0
+2026-12-17T01:33:38.460Z	completed	0	5	0	0	0	0	0	0	0	0	0	0	5	0	0	0	0	0	0
+2026-12-17T01:35:00.021Z	completed	0	5	472	242	0	0	0	0	0	0	149	81	5	0	0	0	0	0	0
+2026-12-21T23:03:38.937Z	completed	120	1	10279	9341	0	901	20	0	1	0	1	2	3	0	0	13	0	3	0
+2026-12-21T23:04:03.401Z	completed	0	5	0	0	0	0	0	0	0	0	0	0	5	0	0	0	0	0	0
+2026-12-21T23:05:10.973Z	completed	0	5	467	254	0	0	0	0	0	0	191	22	5	0	0	0	0	0	0
+2026-12-24T07:52:59.531Z	completed	120	1	10233	9291	0	905	18	0	5	0	11	3	3	0	0	0	0	3	0
+2026-12-24T07:53:51.571Z	completed	0	5	480	240	0	0	0	0	0	0	225	15	5	0	0	0	0	0	0

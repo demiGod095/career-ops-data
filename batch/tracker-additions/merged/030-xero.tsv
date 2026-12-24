@@ -1,0 +1,2 @@
+num	date	company	role	status	score	pdf	report	notes	url
+030	2026-12-22	Xero	Lead/Staff Backend Engineer - Xero Accounting App	Evaluated	3.3/5	❌	[030](reports/030-xero-2026-12-22.md)	Consider — Lead/Staff stretch; missing Kafka/SQS/EventBridge, revenue ownership, K8s, Postgres, GraphQL, .NET + 2026 Opt Out PIP policy; Location: Melbourne, VIC (Hybrid); posted: 2026-12-17	https://jobs.ashbyhq.com/xero/f2f032d2-b2c9-4bd4-8e54-97431b5a1cbb

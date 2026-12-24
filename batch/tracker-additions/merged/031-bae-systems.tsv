@@ -1,0 +1,2 @@
+num	date	company	role	status	score	pdf	report	notes	url
+031	2026-12-22	BAE Systems	Software Engineer	Evaluated	3.2/5	❌	[031](reports/031-bae-systems-2026-12-22.md)	Consider — Python/Linux/NV1-eligible + drone/FSAE roots vs missing DO-178C/DO-331/ARP4754A/ARP94910 & RTOS; check BAE Linux SysEng instead; Ref BAE/1960893EXT; job id 96559896; closes 2027-01-08; Location: Melbourne VIC (Hybrid)	https://careers.au.baesystems.com/jobtools/jncustomsearch.viewFullSingle?in_organid=16804&in_jnCounter=226747211

@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shreyas Walvekar</title>
+    <meta name="description" content="DevOps & Cloud Infrastructure Engineer based in Melbourne, Australia.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono&display=swap"
+        rel="stylesheet">
+    <style>
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            --bg: #F4F0E8;
+            --ink: #181818;
+            --mid: #555;
+            --faint: #999;
+            --accent: #1D4E4E;
+            --rule: #D8D2C6;
+            --tag-bg: #E8E2D6;
+            --max: 760px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--ink);
+            font-family: 'IBM Plex Sans', sans-serif;
+            font-size: 16px;
+            line-height: 1.7;
+            padding: 0 24px;
+            opacity: 0;
+            animation: appear 0.6s ease forwards;
+        }
+
+        @keyframes appear {
+            to {
+                opacity: 1;
+            }
+        }
+
+        /* Layout wrapper */
+        .wrap {
+            max-width: var(--max);
+            margin: 0 auto;
+        }
+
+        /* Horizontal rule */
+        hr {
+            border: none;
+            border-top: 1px solid var(--rule);
+            margin: 56px 0;
+        }
+
+        /* Hero */
+        header {
+            padding: 80px 0 0;
+        }
+
+        .name {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(42px, 8vw, 72px);
+            font-weight: 600;
+            line-height: 1.05;
+            letter-spacing: -0.02em;
+            color: var(--ink);
+        }
+
+        .title {
+            margin-top: 16px;
+            font-size: 15px;
+            font-weight: 500;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--accent);
+        }
+
+        .location {
+            margin-top: 6px;
+            font-size: 14px;
+            color: var(--faint);
+            font-family: 'IBM Plex Mono', monospace;
+        }
+
+        .links {
+            margin-top: 28px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .links a {
+            display: inline-block;
+            padding: 8px 18px;
+            font-size: 13px;
+            font-family: 'IBM Plex Mono', monospace;
+            text-decoration: none;
+            border: 1px solid var(--rule);
+            border-radius: 2px;
+            color: var(--ink);
+            transition: background 0.15s, border-color 0.15s, color 0.15s;
+        }
+
+        .links a:hover {
+            background: var(--accent);
+            border-color: var(--accent);
+            color: var(--bg);
+        }
+
+        .links a.primary {
+            background: var(--accent);
+            border-color: var(--accent);
+            color: var(--bg);
+        }
+
+        .links a.primary:hover {
+            background: #163a3a;
+            border-color: #163a3a;
+        }
+
+        /* Section headings */
+        .section-label {
+            font-family: 'IBM Plex Mono', monospace;
+            font-size: 11px;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--faint);
+            margin-bottom: 28px;
+        }
+
+        /* About */
+        .about p {
+            font-size: 16px;
+            line-height: 1.8;
+            color: var(--ink);
+            margin-bottom: 20px;
+        }
+
+        .about p:last-child {
+            margin-bottom: 0;
+        }
+
+        .about em {
+            font-style: italic;
+            color: var(--mid);
+        }
+
+        /* Projects */
+        .projects-list {
+            display: flex;
+            flex-direction: column;
+            gap: 28px;
+        }
+
+        .project-title {
+            font-size: 16px;
+            font-weight: 500;
+            color: var(--ink);
+            margin-bottom: 6px;
+        }
+
+        .project-desc {
+            font-size: 15px;
+            line-height: 1.7;
+            color: var(--mid);
+            margin-bottom: 10px;
+        }
+
+        /* Skills */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 32px;
+        }
+
+        .skill-group-name {
+            font-family: 'IBM Plex Mono', monospace;
+            font-size: 11px;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 12px;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .tag {
+            font-family: 'IBM Plex Mono', monospace;
+            font-size: 12px;
+            padding: 4px 10px;
+            background: var(--tag-bg);
+            border-radius: 2px;
+            color: var(--mid);
+            white-space: nowrap;
+        }
+
+        /* Footer */
+        footer {
+            padding: 40px 0 64px;
+            font-family: 'IBM Plex Mono', monospace;
+            font-size: 12px;
+            color: var(--faint);
+        }
+
+        /* Responsive */
+        @media (max-width: 480px) {
+            body {
+                padding: 0 20px;
+            }
+
+            header {
+                padding-top: 56px;
+            }
+
+            .skills-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wrap">
+
+        <!-- Hero -->
+        <header>
+            <h1 class="name">Shreyas<br>Walvekar</h1>
+            <p class="title">DevOps &amp; Cloud Infrastructure Engineer</p>
+            <p class="location">Melbourne, VIC &nbsp;·&nbsp; AU</p>
+            <nav class="links">
+                <a href="mailto:me@shreyas.au" class="primary">me@shreyas.au</a>
+                <a href="https://www.linkedin.com/in/shreyasw/" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="/Shreyas-Walvekar-CV.pdf" target="_blank" rel="noopener">CV</a>
+            </nav>
+        </header>
+
+        <hr>
+
+        <!-- About -->
+        <section class="about">
+            <p class="section-label">About</p>
+            <p>I like infrastructure that's boring in the best possible way: systems that run quietly, fail gracefully,
+                and don't wake you up at 2am. Getting there takes unglamorous work: understanding how things actually
+                break, writing the runbook before you need it, and building monitoring that tells you something useful
+                instead of paging you over IPs nobody remembers.</p>
+            <p>I've spent the past 5+ years at RealThing AI doing exactly that, growing from software development into
+                owning production infrastructure end to end. That has covered migrating AWS EC2 workloads onto a
+                7-server bare-metal fleet across the UK and US (~70% lower monthly EC2 compute spend, zero downtime),
+                provisioning a US government client's AWS environment in Terraform through CIS hardening sign-off,
+                building a custom Android EMM platform when a third-party MDM fell short, running vulnerability scanning
+                and self-hosted GitLab CI/CD, and standing up dedicated Flatcar Linux and rootless Podman hosts for
+                multi-developer AI/LLM coding agent workflows.</p>
+            <p>At home I run a multi-node Proxmox homelab with a virtualised OPNsense router, 802.1Q VLANs, WireGuard,
+                Cloudflare Tunnels, and isolated multi-user Linux environments for AI coding agents. It's where I test
+                networking, security, and automation ideas before I trust them in production.</p>
+            <p>Master of IT (Distributed Computing), University of Melbourne. Australian Citizen.</p>
+        </section>
+
+        <hr>
+
+        <!-- Projects -->
+        <section>
+            <p class="section-label">Projects</p>
+            <div class="projects-list">
+
+                <div>
+                    <p class="project-title">Self-Hosted Multi-Node Homelab Infrastructure</p>
+                    <p class="project-desc">Operate 25+ containerised services across Proxmox VE (Linux VMs, LXC,
+                        nightly zstd vzdump), virtualised OPNsense (802.1Q VLANs, WireGuard VPN, Unbound DoT/DNSBL,
+                        os-git-backup), Oracle Cloud ARM64 VM, Cloudflare Tunnels, custom Python Cloudflare DDNS
+                        (systemd timers), and isolated multi-user Linux environments for AI/LLM coding agents.</p>
+                    <div class="tags">
+                        <span class="tag">Proxmox VE</span>
+                        <span class="tag">OPNsense</span>
+                        <span class="tag">WireGuard</span>
+                        <span class="tag">Cloudflare Tunnels</span>
+                        <span class="tag">LXC</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">systemd</span>
+                    </div>
+                </div>
+
+                <div>
+                    <p class="project-title">Local Solar EV Charging &amp; OCPP 1.6 Proxy</p>
+                    <p class="project-desc">Built a custom Python OCPP 1.6 WebSocket proxy (Home Assistant add-on)
+                        intercepting vendor-specific OCPP DataTransfer meter messages and publishing grid current over
+                        persistent MQTT (with LWT availability) to drive 100% local excess-solar EV charging (7-32 A)
+                        and time-of-use tariff tracking with zero cloud dependency.</p>
+                    <div class="tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">OCPP 1.6</span>
+                        <span class="tag">WebSockets</span>
+                        <span class="tag">MQTT</span>
+                        <span class="tag">Home Assistant</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- Skills -->
+        <section>
+            <p class="section-label">Skills &amp; Tools</p>
+            <div class="skills-grid">
+
+                <div class="skill-group">
+                    <p class="skill-group-name">Cloud</p>
+                    <div class="tags">
+                        <span class="tag">AWS</span>
+                        <span class="tag">EC2</span>
+                        <span class="tag">ECS Fargate</span>
+                        <span class="tag">RDS</span>
+                        <span class="tag">Lambda</span>
+                        <span class="tag">S3</span>
+                        <span class="tag">IAM</span>
+                        <span class="tag">CloudWatch</span>
+                        <span class="tag">Cost Explorer</span>
+                        <span class="tag">Oracle Cloud</span>
+                        <span class="tag">GCP (APIs)</span>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <p class="skill-group-name">DevOps &amp; Platforms</p>
+                    <div class="tags">
+                        <span class="tag">Terraform</span>
+                        <span class="tag">IaC</span>
+                        <span class="tag">GitLab CI/CD</span>
+                        <span class="tag">Self-hosted GitLab</span>
+                        <span class="tag">AI/LLM Coding Agents</span>
+                        <span class="tag">Android Mgmt API</span>
+                        <span class="tag">Jira</span>
+                        <span class="tag">Google Workspace</span>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <p class="skill-group-name">Virtualisation &amp; Containers</p>
+                    <div class="tags">
+                        <span class="tag">Proxmox VE</span>
+                        <span class="tag">Docker</span>
+                        <span class="tag">Docker Compose</span>
+                        <span class="tag">Podman (rootless)</span>
+                        <span class="tag">LXC</span>
+                        <span class="tag">Oracle VirtualBox</span>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <p class="skill-group-name">Operating Systems</p>
+                    <div class="tags">
+                        <span class="tag">Linux</span>
+                        <span class="tag">Debian</span>
+                        <span class="tag">Ubuntu</span>
+                        <span class="tag">Alpine</span>
+                        <span class="tag">Flatcar Linux</span>
+                        <span class="tag">systemd</span>
+                        <span class="tag">Windows Server</span>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <p class="skill-group-name">Security</p>
+                    <div class="tags">
+                        <span class="tag">Trivy</span>
+                        <span class="tag">Prowler</span>
+                        <span class="tag">Gitleaks</span>
+                        <span class="tag">SecObserve</span>
+                        <span class="tag">CIS Benchmark</span>
+                        <span class="tag">Keycloak SSO</span>
+                        <span class="tag">Fwknop</span>
+                        <span class="tag">Certbot</span>
+                        <span class="tag">Let's Encrypt</span>
+                        <span class="tag">SPF/DKIM/DMARC</span>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <p class="skill-group-name">Observability</p>
+                    <div class="tags">
+                        <span class="tag">Prometheus</span>
+                        <span class="tag">Grafana</span>
+                        <span class="tag">Alertmanager</span>
+                        <span class="tag">Beszel</span>
+                        <span class="tag">Gotify</span>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <p class="skill-group-name">Networking &amp; Web</p>
+                    <div class="tags">
+                        <span class="tag">VLANs</span>
+                        <span class="tag">OPNsense</span>
+                        <span class="tag">WireGuard</span>
+                        <span class="tag">IPtables</span>
+                        <span class="tag">DNS</span>
+                        <span class="tag">Unbound DNS</span>
+                        <span class="tag">Cloudflare</span>
+                        <span class="tag">Cloudflare Tunnels</span>
+                        <span class="tag">Route 53</span>
+                        <span class="tag">Caddy</span>
+                        <span class="tag">Reverse Proxy</span>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <p class="skill-group-name">Backup &amp; Data</p>
+                    <div class="tags">
+                        <span class="tag">rdiff-backup</span>
+                        <span class="tag">UrBackup</span>
+                        <span class="tag">MySQL</span>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <p class="skill-group-name">Programming &amp; Protocols</p>
+                    <div class="tags">
+                        <span class="tag">Java</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">Shell</span>
+                        <span class="tag">C/C++</span>
+                        <span class="tag">C#</span>
+                        <span class="tag">MQTT</span>
+                        <span class="tag">WebSockets</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <hr>
+
+        <footer>
+            &copy; Shreyas Walvekar &nbsp;·&nbsp; Melbourne, AU &nbsp;·&nbsp; me@shreyas.au
+        </footer>
+
+    </div>
+</body>
+
+</html>

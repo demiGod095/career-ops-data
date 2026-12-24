@@ -1,0 +1,5 @@
+# Transient caches & derived indexes (rebuilt automatically)
+data/cache/
+data/applications.db
+*.bak
+.DS_Store

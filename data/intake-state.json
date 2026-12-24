@@ -1,0 +1,16 @@
+{
+  "ingested": {
+    "ai-export/claude-work-chat-2026-12.md": {
+      "hash": "01fc9335d73c1962b105825a4a63c624b7f1135c0c8276d1c50ad001fb7178f2",
+      "ingestedAt": "2026-12-16T21:48:35.230Z"
+    },
+    "ai-export/claude-work-email-jira-2026-12.md": {
+      "hash": "ff2a11dfd497c99a88c1f3f394fcc71d4b25e6950b5ca3e03c6dd41e34d6d4a3",
+      "ingestedAt": "2026-12-16T21:48:35.230Z"
+    },
+    "ai-export/agy-personal-2026-12.md": {
+      "hash": "789e8dd7eff5a293d1b9e4ae05eaa5c934f8c6241272679b118c83c833bfe630",
+      "ingestedAt": "2026-12-17T00:20:21.592Z"
+    }
+  }
+}
