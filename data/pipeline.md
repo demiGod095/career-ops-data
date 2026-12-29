@@ -12,6 +12,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/airwallex/63aeda84-dcf8-4ad0-be04-2771c269ca35 | Airwallex | Senior Software Engineer, AI Tooling | AU - Melbourne · Melbourne · Australia · AU - Sydney · Sydney | 180000-220000 AUD | posted: 2026-12-24 | yrs: 8/10+ | note: marginal 3.2/5
 - [ ] https://www.seek.com.au/job/96390807 | Private Advertiser | Senior Full Stack Software Engineer | South Melbourne, Melbourne VIC, Australia | note: marginal 3.2/5 (undisclosed employer)
 
+- [ ] https://www.fastly.com/about/jobs/apply?gh_jid=8471893 | Fastly | Senior Site Reliability Engineer | Australia (Remote) | posted: 2026-12-10 | yrs: none stated
+- [ ] https://www.akqa.com/jobs/8512557/?gh_jid=8512557 | AKQA | Senior Marketing Cloud Engineer (Braze) | Melbourne, Victoria, Australia, Sydney, New South Wales, Australia | posted: 2026-12-24 | yrs: none stated
+- [ ] https://apply.workable.com/j/9674E60A0F | ShiftCare | Senior Platform Engineer | Australia · Remote | yrs: none stated
+
+- [ ] https://www.seek.com.au/job/96690093 | Toshiba Global Commerce Solutions | System Engineer - Retail/POS Platform | South Yarra, Melbourne VIC, Australia
+- [ ] https://www.seek.com.au/job/96657078 | Frequentis Australasia PTY LTD | Systems Engineer (Multiple Roles) | Melbourne VIC, Australia
+
 ## Processed
 
 - [x] #034 | https://www.seek.com.au/job/96387303 | NCS Australia | Senior AWS DevOps Engineer | 4.6/5 | PDF ✅

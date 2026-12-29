@@ -1,0 +1,88 @@
+{
+  "consent": "yes",
+  "consent_at": "2026-12-29T08:17:48.210Z",
+  "last_catalog_built_at": "2026-12-28T16:01:28Z",
+  "searches": {
+    "[[\"query\",\"DevOps*\"]]": {
+      "since": "2026-12-22T08:18:00Z",
+      "cursor": "eyJ2IjozLCJzIjoxMzQ3ODY1MiwiYSI6IjlkZTY5ZTU4MDBlODIzYzA5MDNkNTQ2YmIzMmM5NWI0IiwiZCI6IjE1MzQ4ZDFmN2NlNWUwNDA0NzgxMGQ3MzNjMjIzMzU5In0",
+      "cursor_built_at": "2026-12-28T16:01:28Z"
+    },
+    "[[\"query\",\"Cloud* Infrastructure*\"]]": {
+      "since": "2026-12-22T08:18:00Z",
+      "cursor": "eyJ2IjozLCJzIjoxMjEzNjk5MiwiYSI6IjcyYWZmNDViNDkwOTViN2E0MDA0ZDcxOTkyMWUwYTlhIiwiZCI6IjE1MzQ4ZDFmN2NlNWUwNDA0NzgxMGQ3MzNjMjIzMzU5In0",
+      "cursor_built_at": "2026-12-28T16:01:28Z"
+    },
+    "[[\"query\",\"Platform* Engineer*\"]]": {
+      "since": "2026-12-22T08:18:00Z",
+      "cursor": "eyJ2IjozLCJzIjoxMzUwMTA3MiwiYSI6IjI5NTlhMjBjOGJmMmJmNWUyOGI5ZTY0ZjBiOTc4ZGY3IiwiZCI6IjE1MzQ4ZDFmN2NlNWUwNDA0NzgxMGQ3MzNjMjIzMzU5In0",
+      "cursor_built_at": "2026-12-28T16:01:28Z"
+    },
+    "[[\"query\",\"Software* Engineer*\"]]": {
+      "since": "2026-12-22T08:18:00Z",
+      "cursor": "eyJ2IjozLCJzIjoxMzYwNDk3MiwiYSI6IjBjZjRjM2ViYWU1MDk0MjkwZWJlOTUyMzhkZTdiMDhlIiwiZCI6IjE1MzQ4ZDFmN2NlNWUwNDA0NzgxMGQ3MzNjMjIzMzU5In0",
+      "cursor_built_at": "2026-12-28T16:01:28Z"
+    },
+    "[[\"query\",\"System* Admin*\"]]": {
+      "since": "2026-12-22T08:18:00Z",
+      "cursor": "eyJ2IjozLCJzIjoxMzMxODA4NCwiYSI6IjdlOTYxYTE1ZmJhMmZlODhiMDE1ZWYzNjYxNDcwZDI2IiwiZCI6IjE1MzQ4ZDFmN2NlNWUwNDA0NzgxMGQ3MzNjMjIzMzU5In0",
+      "cursor_built_at": "2026-12-28T16:01:28Z"
+    },
+    "[[\"query\",\"Systems* Administrator*\"]]": {
+      "since": "2026-12-22T08:18:00Z",
+      "cursor": "eyJ2IjozLCJzIjoxMjcwNzYwOCwiYSI6IjUzOGNjYmIwNDAxZjk3NDViZmQ0OWMzZDRjYTczMjhlIiwiZCI6IjE1MzQ4ZDFmN2NlNWUwNDA0NzgxMGQ3MzNjMjIzMzU5In0",
+      "cursor_built_at": "2026-12-28T16:01:28Z"
+    },
+    "[[\"query\",\"Site* Reliability*\"]]": {
+      "since": "2026-12-22T08:18:00Z",
+      "cursor": "eyJ2IjozLCJzIjoxMjE0NTQzNiwiYSI6IjYxNGM2MzE2YjZjZDUzNmY2ZDJmZmU0OTI1NWViNWZhIiwiZCI6IjE1MzQ4ZDFmN2NlNWUwNDA0NzgxMGQ3MzNjMjIzMzU5In0",
+      "cursor_built_at": "2026-12-28T16:01:28Z"
+    },
+    "[[\"query\",\"SRE\"]]": {
+      "since": "2026-12-22T08:18:00Z",
+      "cursor": "eyJ2IjozLCJzIjoxMjExODM2MCwiYSI6ImIzNjdjYjNlMTg5NTBjYjZhNDY0MTMyMmJkMmQ3NDY1IiwiZCI6IjE1MzQ4ZDFmN2NlNWUwNDA0NzgxMGQ3MzNjMjIzMzU5IiwidCI6MH0",
+      "cursor_built_at": "2026-12-28T16:01:28Z"
+    },
+    "[[\"query\",\"Infrastructure* Engineer*\"]]": {
+      "since": "2026-12-22T08:18:00Z",
+      "cursor": "eyJ2IjozLCJzIjoxMzU1Nzc3MiwiYSI6ImNhM2M5ZDYxZGNlOWEzYTc5YjkxNDZhZWVjNmY4YTkxIiwiZCI6IjE1MzQ4ZDFmN2NlNWUwNDA0NzgxMGQ3MzNjMjIzMzU5In0",
+      "cursor_built_at": "2026-12-28T16:01:28Z"
+    },
+    "[[\"query\",\"Cloud* Engineer*\"]]": {
+      "since": "2026-12-22T08:18:00Z",
+      "cursor": "eyJ2IjozLCJzIjoxMzU2NTU5NiwiYSI6IjdlMWNiMmQwYzZiMmExYWZlYjE5MGMyMmUzZDdiYmYyIiwiZCI6IjE1MzQ4ZDFmN2NlNWUwNDA0NzgxMGQ3MzNjMjIzMzU5In0",
+      "cursor_built_at": "2026-12-28T16:01:28Z"
+    },
+    "[[\"query\",\"Systems* Engineer*\"]]": {
+      "since": "2026-12-22T08:18:00Z",
+      "cursor": "eyJ2IjozLCJzIjoxMzU4MzI0MCwiYSI6IjgwY2YzNmIyZmZjZThhMGIzMGExNDk3ZWRiMjc3MzEyIiwiZCI6IjE1MzQ4ZDFmN2NlNWUwNDA0NzgxMGQ3MzNjMjIzMzU5In0",
+      "cursor_built_at": "2026-12-28T16:01:28Z"
+    },
+    "[[\"query\",\"Backend* Engineer*\"]]": {
+      "since": "2026-12-22T08:18:00Z",
+      "cursor": "eyJ2IjozLCJzIjoxMzU0MTUxNiwiYSI6ImMxOTcwMmRjYzM5ZGE0ODgzNDRiYWVmMGRkOTYzODc0IiwiZCI6IjE1MzQ4ZDFmN2NlNWUwNDA0NzgxMGQ3MzNjMjIzMzU5In0",
+      "cursor_built_at": "2026-12-28T16:01:28Z"
+    },
+    "[[\"query\",\"Cloud* Security*\"]]": {
+      "since": "2026-12-22T08:18:00Z",
+      "cursor": "eyJ2IjozLCJzIjoxMjU2MTc2OCwiYSI6IjVmOGJkYWY0ZmNkNjkwNjIzYThlODkzMmYwMzk4NmNiIiwiZCI6IjE1MzQ4ZDFmN2NlNWUwNDA0NzgxMGQ3MzNjMjIzMzU5In0",
+      "cursor_built_at": "2026-12-28T16:01:28Z"
+    },
+    "[[\"query\",\"DevSecOps*\"]]": {
+      "since": "2026-12-22T08:18:00Z",
+      "cursor": "eyJ2IjozLCJzIjoxMjYzMTE5NiwiYSI6IjZlYTNjZWU1OWMzODViNTE3M2JlMTBjN2RkNTY0NjA3IiwiZCI6IjE1MzQ4ZDFmN2NlNWUwNDA0NzgxMGQ3MzNjMjIzMzU5In0",
+      "cursor_built_at": "2026-12-28T16:01:28Z"
+    },
+    "[[\"query\",\"System* Engineer*\"]]": {
+      "since": "2026-12-22T08:18:00Z",
+      "cursor": "eyJ2IjozLCJzIjoxMzU5MTAxNiwiYSI6ImE2MzZhNDYxYmVmN2FkZTQwNmNmNGM5MzYyNjEyYTViIiwiZCI6IjE1MzQ4ZDFmN2NlNWUwNDA0NzgxMGQ3MzNjMjIzMzU5In0",
+      "cursor_built_at": "2026-12-28T16:01:28Z"
+    },
+    "[[\"query\",\"System* Development* Engineer*\"]]": {
+      "since": "2026-12-28T16:01:28Z"
+    },
+    "[[\"query\",\"Systems* Development* Engineer*\"]]": {
+      "since": "2026-12-28T16:01:28Z"
+    }
+  }
+}
