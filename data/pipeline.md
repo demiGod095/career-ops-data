@@ -14,7 +14,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 ## Processed
 
-- [x] #038 | https://apply.workable.com/j/9674E60A0F | ShiftCare | Senior Platform Engineer | 4.7/5 | PDF ❌
+- [x] #038 | https://apply.workable.com/j/9674E60A0F | ShiftCare | Senior Platform Engineer | 4.7/5 | PDF ✅
 - [x] #039 | https://www.seek.com.au/job/96690093 | Toshiba Global Commerce Solutions | System Engineer - Retail/POS Platform | 3.9/5 | PDF ❌
 - [x] #040 | https://www.fastly.com/about/jobs/apply?gh_jid=8471893 | Fastly | Senior Site Reliability Engineer | 3.7/5 | PDF ❌
 
