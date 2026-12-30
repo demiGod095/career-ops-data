@@ -10,7 +10,7 @@
 **Decision:** Apply
 **Legitimacy:** High Confidence
 **Work Auth:** ➖ Not needed
-**PDF:** pending
+**PDF:** output/029-saab-australia-cv-shreyas-walvekar-2026-12-30.pdf
 
 Apply — Clears every essential engineering requirement (`Java`/`C++`/`C#`, CS degree, Git/CM, agile, NV1-eligible AU citizen) plus most desirable tools (`Bash`, `Python`, `Docker`, `Linux`, Atlassian/Jira) with standout benefits (`14%` super, 6 weeks leave, 9-day fortnight) in Hawthorn, Melbourne; confirm specific Naval/ICT team placement and salary band given the Expression of Interest framing.
 
