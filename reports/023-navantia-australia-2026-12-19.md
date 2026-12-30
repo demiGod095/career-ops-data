@@ -9,7 +9,7 @@
 **Legitimacy:** Proceed with Caution
 **Integrity:** clean
 **Work Auth:** ➖ Not needed
-**PDF:** pending
+**PDF:** output/023-navantia-australia-cv-shreyas-walvekar-2026-12-30.pdf
 
 Apply — Strong direct technical overlap on `C++`, `Python`, Linux, Git, CI/CD, distributed systems (`Master of IT in Distributed Computing`), and cybersecurity/secure development for Navantia Australia's expanding Docklands hub (`able to obtain NV1` matches AU citizenship), tempered by a `7+ years` experience stretch, missing `Rust` and maritime SIL/HIL domain depth, and unstated salary.
 
