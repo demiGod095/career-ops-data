@@ -135,7 +135,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [x] #021 | https://www.seek.com.au/job/96401444 | Maurice Blackburn | Senior Platform Engineer | 4.8/5 | PDF ❌
 - [x] #022 | https://www.seek.com.au/job/96514993 | Esendex | Site Reliability Engineer | 4.7/5 | PDF ❌
 - [x] #023 | https://www.seek.com.au/job/96519532 | NAVANTIA AUSTRALIA PTY LTD | Senior Software Engineer | 4.2/5 | PDF ❌
-- [x] #024 | https://www.seek.com.au/job/96386583 | Toshiba Global Commerce Solutions | DevOps Engineer | 4.3/5 | PDF ❌
+- [x] #024 | https://www.seek.com.au/job/96386583 | Toshiba Global Commerce Solutions | DevOps Engineer | 4.3/5 | PDF ✅
 - [x] #025 | https://www.seek.com.au/job/96376784 | Commonwealth Bank | Staff Software Engineer | 3.7/5 | PDF ❌
 - [x] #026 | https://www.seek.com.au/job/96373203 | Control Bionics | Software Engineer – Medical Device Applications | 3.6/5 | PDF ❌
 - [x] #027 | https://www.seek.com.au/job/96390703 | Johns Lyng Group (Global 360) | Senior DevOps Engineer — Report #027 (4.7/5 Apply; live direct at https://www.johnslyngcareers.com.au/)

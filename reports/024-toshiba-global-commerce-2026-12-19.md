@@ -9,7 +9,7 @@
 **Legitimacy:** Proceed with Caution
 **Integrity:** clean
 **Work Auth:** ➖ Not needed
-**PDF:** pending
+**PDF:** output/024-toshiba-global-commerce-solutions-cv-shreyas-walvekar-2026-12-30.pdf
 
 Apply — Strong core overlap across Linux, Bash/Python, Terraform, GitLab CI/CD, Docker, Prometheus/Grafana monitoring, DevSecOps, and on-prem/AWS infrastructure in South Yarra, though verify salary clears `$120k AUD` given the `Minimum 2 years` gate and transferability across Azure DevOps, Kubernetes, and ELK.
 
