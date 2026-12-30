@@ -12,14 +12,14 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/airwallex/63aeda84-dcf8-4ad0-be04-2771c269ca35 | Airwallex | Senior Software Engineer, AI Tooling | AU - Melbourne · Melbourne · Australia · AU - Sydney · Sydney | 180000-220000 AUD | posted: 2026-12-24 | yrs: 8/10+ | note: marginal 3.2/5
 - [ ] https://www.seek.com.au/job/96390807 | Private Advertiser | Senior Full Stack Software Engineer | South Melbourne, Melbourne VIC, Australia | note: marginal 3.2/5 (undisclosed employer)
 
-- [ ] https://www.fastly.com/about/jobs/apply?gh_jid=8471893 | Fastly | Senior Site Reliability Engineer | Australia (Remote) | posted: 2026-12-10 | yrs: none stated
-- [ ] https://www.akqa.com/jobs/8512557/?gh_jid=8512557 | AKQA | Senior Marketing Cloud Engineer (Braze) | Melbourne, Victoria, Australia, Sydney, New South Wales, Australia | posted: 2026-12-24 | yrs: none stated
-- [ ] https://apply.workable.com/j/9674E60A0F | ShiftCare | Senior Platform Engineer | Australia · Remote | yrs: none stated
-
-- [ ] https://www.seek.com.au/job/96690093 | Toshiba Global Commerce Solutions | System Engineer - Retail/POS Platform | South Yarra, Melbourne VIC, Australia
-- [ ] https://www.seek.com.au/job/96657078 | Frequentis Australasia PTY LTD | Systems Engineer (Multiple Roles) | Melbourne VIC, Australia
-
 ## Processed
+
+- [x] #038 | https://apply.workable.com/j/9674E60A0F | ShiftCare | Senior Platform Engineer | 4.7/5 | PDF ❌
+- [x] #039 | https://www.seek.com.au/job/96690093 | Toshiba Global Commerce Solutions | System Engineer - Retail/POS Platform | 3.9/5 | PDF ❌
+- [x] #040 | https://www.fastly.com/about/jobs/apply?gh_jid=8471893 | Fastly | Senior Site Reliability Engineer | 3.7/5 | PDF ❌
+
+- [x] #-- | https://www.akqa.com/jobs/8512557/?gh_jid=8512557 | AKQA | Senior Marketing Cloud Engineer (Braze) | skipped (triage 1.8/5: pure MarTech marketing automation (Braze, Adobe Campaign, Bloomreach, Salesforce, Liquid) mismatch)
+- [x] #-- | https://www.seek.com.au/job/96657078 | Frequentis Australasia PTY LTD | Systems Engineer (Multiple Roles) | skipped (triage 2.5/5: Air Traffic Control / Voice Comm / ASDEFCON requirements-traceability V&V engineering, not cloud/Linux DevOps)
 
 - [x] #034 | https://www.seek.com.au/job/96387303 | NCS Australia | Senior AWS DevOps Engineer | 4.6/5 | PDF ✅
 - [x] #035 | https://www.seek.com.au/job/96221175 | Future Grid (via HR Adviser Australia) | DevOps Engineer | 4.5/5 | PDF ✅
